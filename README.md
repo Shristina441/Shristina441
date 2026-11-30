@@ -2,7 +2,7 @@
 
  # Hi, I'm Shristina Neupane 👋
 
-### BSc CSIT Student | Python Learner | Technology Enthusiast
+### BSc CSIT Student |  Learner | Technology Enthusiast
 
 Welcome to my GitHub profile!
 
