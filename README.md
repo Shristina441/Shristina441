@@ -10,7 +10,7 @@ I'm a computer science student exploring programming, web development, and techn
 
 ###  Currently Exploring
 - Python Programming
-- Data Analysis Fundamentals
+- Data Analysis fundamentals
 - Web Development
 - Problem Solving
 
